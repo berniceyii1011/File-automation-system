@@ -50,10 +50,6 @@ interface ScanResult {
   unexpectedFolders: UnexpectedFolder[]
   ruleViolations: string[]
   suggestedFixes: SuggestedFix[]
-  folderStructureScore: number
-  fileCompletenessScore: number
-  namingConventionScore: number
-  ruleComplianceScore: number
   overallScore: number
   fileTypeStats: { category: string; count: number; sizeMB: number }[]
 }
@@ -223,17 +219,10 @@ export default function ScanPage() {
         }
       }
 
-      const folderStructureScore = expectedItems > 0
+      // Simple, honest compliance score: percentage of required items found
+      const overallScore = expectedItems > 0
         ? Math.round((matchedItems / expectedItems) * 100)
         : 100
-      const fileCompletenessScore = expectedItems > 0
-        ? Math.round(((expectedItems - missing.filter(m => m.type === 'file').length) / expectedItems) * 100)
-        : 100
-      const namingConventionScore = 100
-      const ruleComplianceScore = 100
-      const overallScore = Math.round(
-        (folderStructureScore + fileCompletenessScore + namingConventionScore + ruleComplianceScore) / 4
-      )
 
       const durationMs = performance.now() - startTime
       const scanId = `SCN-${new Date().toISOString().slice(0, 19).replace(/[-:T]/g, '')}`
@@ -255,10 +244,6 @@ export default function ScanPage() {
         unexpectedFolders,
         ruleViolations: [],
         suggestedFixes,
-        folderStructureScore,
-        fileCompletenessScore,
-        namingConventionScore,
-        ruleComplianceScore,
         overallScore,
         fileTypeStats,
       }
@@ -598,17 +583,7 @@ export default function ScanPage() {
                 </div>
               )}
 
-              {/* Compliance Breakdown */}
-              <div className="bg-gray-900 border border-gray-800 rounded-xl p-6">
-                <h2 className="text-xl font-bold text-white mb-4">📊 Compliance Breakdown</h2>
-                <div className="grid grid-cols-2 gap-4">
-                  <div><p className="text-gray-500">Folder Structure</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${result.folderStructureScore}%` }}></div></div><p className="text-right text-sm">{result.folderStructureScore}%</p></div>
-                  <div><p className="text-gray-500">File Completeness</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${result.fileCompletenessScore}%` }}></div></div><p className="text-right text-sm">{result.fileCompletenessScore}%</p></div>
-                  <div><p className="text-gray-500">Naming Convention</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${result.namingConventionScore}%` }}></div></div><p className="text-right text-sm">{result.namingConventionScore}%</p></div>
-                  <div><p className="text-gray-500">Rule Compliance</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${result.ruleComplianceScore}%` }}></div></div><p className="text-right text-sm">{result.ruleComplianceScore}%</p></div>
-                </div>
-              </div>
-
+              
               {/* File Type Breakdown */}
               <div className="bg-gray-900 border border-gray-800 rounded-xl p-6">
                 <h2 className="text-xl font-bold text-white mb-4">📁 File Type Breakdown</h2>

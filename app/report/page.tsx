@@ -398,17 +398,6 @@ export default function ReportListPage() {
                 </div>
               )}
 
-              {/* Compliance Breakdown */}
-              <div className="bg-gray-800/50 rounded-xl p-4">
-                <h3 className="text-lg font-semibold text-white mb-3">📊 Compliance Breakdown</h3>
-                <div className="grid grid-cols-2 gap-4">
-                  <div><p className="text-gray-500">Folder Structure</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${selectedReport.folderStructureScore}%` }}></div></div><p className="text-right text-sm">{selectedReport.folderStructureScore}%</p></div>
-                  <div><p className="text-gray-500">File Completeness</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${selectedReport.fileCompletenessScore}%` }}></div></div><p className="text-right text-sm">{selectedReport.fileCompletenessScore}%</p></div>
-                  <div><p className="text-gray-500">Naming Convention</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${selectedReport.namingConventionScore}%` }}></div></div><p className="text-right text-sm">{selectedReport.namingConventionScore}%</p></div>
-                  <div><p className="text-gray-500">Rule Compliance</p><div className="w-full bg-gray-700 rounded-full h-2"><div className="bg-blue-500 h-2 rounded-full" style={{ width: `${selectedReport.ruleComplianceScore}%` }}></div></div><p className="text-right text-sm">{selectedReport.ruleComplianceScore}%</p></div>
-                </div>
-              </div>
-
               {/* File Type Breakdown */}
               <div className="bg-gray-800/50 rounded-xl p-4">
                 <h3 className="text-lg font-semibold text-white mb-3">📁 File Type Breakdown</h3>

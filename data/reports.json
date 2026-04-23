@@ -988,5 +988,136 @@
         "sizeMB": 0
       }
     ]
+  },
+  {
+    "id": "1776870650198",
+    "scannedAt": "2026-04-22T15:10:50.154Z",
+    "scanId": "SCN-20260422151050",
+    "scannedPath": "/",
+    "durationMs": 180.6999999997206,
+    "templateId": "",
+    "user": "Bernice Mei Wei YII",
+    "totalFolders": 7,
+    "totalFiles": 1,
+    "expectedItems": 0,
+    "matchedItems": 0,
+    "missingItems": [],
+    "namingIssues": [],
+    "unexpectedFolders": [],
+    "ruleViolations": [],
+    "suggestedFixes": [],
+    "folderStructureScore": 100,
+    "fileCompletenessScore": 100,
+    "namingConventionScore": 100,
+    "ruleComplianceScore": 100,
+    "overallScore": 100,
+    "fileTypeStats": [
+      {
+        "category": "Documents",
+        "count": 1,
+        "sizeMB": 1.490727424621582
+      },
+      {
+        "category": "Images",
+        "count": 0,
+        "sizeMB": 0
+      },
+      {
+        "category": "Videos",
+        "count": 0,
+        "sizeMB": 0
+      },
+      {
+        "category": "Audio",
+        "count": 0,
+        "sizeMB": 0
+      }
+    ]
+  },
+  {
+    "id": "1776923009265",
+    "scannedAt": "2026-04-23T05:43:28.978Z",
+    "scanId": "SCN-20260423054328",
+    "scannedPath": "/",
+    "durationMs": 253.39999999850988,
+    "templateId": "",
+    "user": "Bernice Mei Wei YII",
+    "totalFolders": 7,
+    "totalFiles": 1,
+    "expectedItems": 0,
+    "matchedItems": 0,
+    "missingItems": [],
+    "namingIssues": [],
+    "unexpectedFolders": [],
+    "ruleViolations": [],
+    "suggestedFixes": [],
+    "folderStructureScore": 100,
+    "fileCompletenessScore": 100,
+    "namingConventionScore": 100,
+    "ruleComplianceScore": 100,
+    "overallScore": 100,
+    "fileTypeStats": [
+      {
+        "category": "Documents",
+        "count": 1,
+        "sizeMB": 1.490727424621582
+      },
+      {
+        "category": "Images",
+        "count": 0,
+        "sizeMB": 0
+      },
+      {
+        "category": "Videos",
+        "count": 0,
+        "sizeMB": 0
+      },
+      {
+        "category": "Audio",
+        "count": 0,
+        "sizeMB": 0
+      }
+    ]
+  },
+  {
+    "id": "1776925495836",
+    "scannedAt": "2026-04-23T06:24:55.673Z",
+    "scanId": "SCN-20260423062455",
+    "scannedPath": "/",
+    "durationMs": 245.69999999552965,
+    "templateId": "",
+    "user": "Bernice Mei Wei YII",
+    "totalFolders": 7,
+    "totalFiles": 1,
+    "expectedItems": 0,
+    "matchedItems": 0,
+    "missingItems": [],
+    "namingIssues": [],
+    "unexpectedFolders": [],
+    "ruleViolations": [],
+    "suggestedFixes": [],
+    "overallScore": 100,
+    "fileTypeStats": [
+      {
+        "category": "Documents",
+        "count": 1,
+        "sizeMB": 1.490727424621582
+      },
+      {
+        "category": "Images",
+        "count": 0,
+        "sizeMB": 0
+      },
+      {
+        "category": "Videos",
+        "count": 0,
+        "sizeMB": 0
+      },
+      {
+        "category": "Audio",
+        "count": 0,
+        "sizeMB": 0
+      }
+    ]
   }
 ]
